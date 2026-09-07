@@ -1,3 +1,4 @@
+26 year Experience in Ministry of Defence as Technician
 Technical Professional | Telecommunication & Electronics Technician | IT Support | CCTV & Biometric Systems | Computer Hardware & Networking | Maintenance & Troubleshooting | 26+ Years Experience I am a highly experienced Technical Professional with 26+ years of hands-on experience in Telecommunications, Electronics, IT Support, Computer Hardware & Software, Networking, CCTV, Biometric Systems, Printers, and Technical Maintenance.
 
 Throughout my career, I have developed strong practical skills in troubleshooting, fault diagnosis, equipment maintenance, repair, system installation, and technical support. My experience includes working in professional and technically demanding environments where reliability, discipline, problem-solving, and teamwork are essential.
